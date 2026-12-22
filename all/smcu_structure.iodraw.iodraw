@@ -353,9 +353,12 @@
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-8" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="420" y="280" as="sourcePoint" />
-            <mxPoint x="420" y="380" as="targetPoint" />
+            <mxPoint x="604.5" y="270" as="sourcePoint" />
+            <mxPoint x="604.5" y="370" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-9" value="Risc-v CORE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="200" width="170" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
