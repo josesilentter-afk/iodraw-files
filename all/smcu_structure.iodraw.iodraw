@@ -428,8 +428,8 @@
             <mxPoint x="730" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aROgnoPXqU8tfEThc0Q1-25" value="WDT" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="470" y="440" width="60" height="50" as="geometry" />
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-25" value="sysCtrl" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="430" width="60" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
