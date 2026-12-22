@@ -357,8 +357,8 @@
             <mxPoint x="604.5" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aROgnoPXqU8tfEThc0Q1-9" value="Risc-v CORE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="140" y="200" width="170" height="80" as="geometry" />
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-9" value="uart" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="450" width="170" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
