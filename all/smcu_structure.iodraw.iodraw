@@ -373,7 +373,7 @@
           <mxGeometry x="690" y="220" width="100" height="80" as="geometry" />
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-14" value="WDT" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="460" y="430" width="100" height="80" as="geometry" />
+          <mxGeometry x="460" y="430" width="60" height="50" as="geometry" />
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-15" value="OTP" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="570" y="220" width="100" height="80" as="geometry" />
@@ -418,8 +418,8 @@
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-23" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="510" y="370" as="sourcePoint" />
-            <mxPoint x="509.5" y="430" as="targetPoint" />
+            <mxPoint x="490" y="370" as="sourcePoint" />
+            <mxPoint x="489.5" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-24" value="" style="endArrow=none;html=1;rounded=0;startArrow=classic;startFill=1;endFill=0;" edge="1" parent="1">
