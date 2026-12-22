@@ -446,6 +446,9 @@
             <mxPoint x="739.5" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-29" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;SMCU&lt;/h1&gt;&lt;div&gt;1.使用嵌入式RISC-V core ,性能对标M3&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="30" width="285" height="120" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
