@@ -375,6 +375,9 @@
         <mxCell id="aROgnoPXqU8tfEThc0Q1-14" value="wdt" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="400" width="100" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-15" value="OTP" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="400" width="100" height="80" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
