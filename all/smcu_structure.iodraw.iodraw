@@ -333,7 +333,7 @@
         <mxCell id="aROgnoPXqU8tfEThc0Q1-4" value="" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=default;curved=0;strokeWidth=3;startFill=0;endFill=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="130" y="370" as="sourcePoint" />
-            <mxPoint x="740" y="370" as="targetPoint" />
+            <mxPoint x="780" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-5" value="SRAM" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -442,8 +442,8 @@
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-28" value="" style="endArrow=none;html=1;rounded=0;startArrow=classic;startFill=1;endFill=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="730" y="300" as="sourcePoint" />
-            <mxPoint x="730" y="370" as="targetPoint" />
+            <mxPoint x="739.5" y="300" as="sourcePoint" />
+            <mxPoint x="739.5" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
