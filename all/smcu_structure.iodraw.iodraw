@@ -328,7 +328,7 @@
           <mxGeometry x="120" y="430" width="170" height="80" as="geometry" />
         </mxCell>
         <mxCell id="aROgnoPXqU8tfEThc0Q1-3" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.6;dx=35;" vertex="1" parent="1">
-          <mxGeometry x="110" y="300" width="100" height="60" as="geometry" />
+          <mxGeometry x="120" y="320" width="660" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
