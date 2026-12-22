@@ -321,8 +321,11 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="aROgnoPXqU8tfEThc0Q1-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-1" value="Risc-v CORE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="130" y="190" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aROgnoPXqU8tfEThc0Q1-2" value="Risc-v CORE" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="200" width="170" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
